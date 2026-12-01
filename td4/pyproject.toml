@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "td4"
+version = "0.1.0"
+description = "TD4 — théorème des schémas, PSO et colonie de fourmis (sac à dos)"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+figures = ["matplotlib"]
+
+[tool.setuptools]
+packages = ["td4"]
+package-dir = {"td4" = "."}
+
+[tool.setuptools.package-data]
+td4 = ["figures/*.png", "sorties/*.txt"]

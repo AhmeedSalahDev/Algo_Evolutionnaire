@@ -1,0 +1,30 @@
+f(2) = 4  f(4) = 0  f(-1) = -5
+1-a) pbest = [2, 4, -1]   1-b) gbest = 2 (f = 4, c'est déjà le maximum de f)
+
+1-c) cas r = 1 (borne haute des tirages)  (r1 = 1.0, r2 = 1.0)
+   i    x0  f(x0)     v1     x1  f(x1)  pbest1
+   1   2.0    4.0   0.00   2.00   4.00    2.00
+   2   4.0    0.0  -4.00   0.00   0.00    4.00
+   3  -1.0   -5.0   6.00   5.00  -5.00   -1.00
+  gbest0 = 2.0   gbest1 = 2.0
+
+1-c) cas r = 0.5 (valeur moyenne des tirages)  (r1 = 0.5, r2 = 0.5)
+   i    x0  f(x0)     v1     x1  f(x1)  pbest1
+   1   2.0    4.0   0.00   2.00   4.00    2.00
+   2   4.0    0.0  -2.00   2.00   4.00    2.00
+   3  -1.0   -5.0   3.00   2.00   4.00    2.00
+  gbest0 = 2.0   gbest1 = 2.0
+
+1-c) cas d'un vrai tirage aléatoire  (r1 = 0.24, r2 = 0.1)
+   i    x0  f(x0)     v1     x1  f(x1)  pbest1
+   1   2.0    4.0   0.00   2.00   4.00    2.00
+   2   4.0    0.0  -0.40   3.60   1.44    3.60
+   3  -1.0   -5.0   0.60  -0.40  -1.76   -0.40
+  gbest0 = 2.0   gbest1 = 2.0
+
+2) PSO complet, n = 10 particules, 30 itérations, 5 graines :
+   graine 0 : gbest = 1.999219  f = 3.99999939  (|gbest - 2| < 0,01 dès l'itération 8)
+   graine 1 : gbest = 2.003000  f = 3.99999100  (|gbest - 2| < 0,01 dès l'itération 12)
+   graine 2 : gbest = 2.000025  f = 4.00000000  (|gbest - 2| < 0,01 dès l'itération 12)
+   graine 3 : gbest = 2.001181  f = 3.99999860  (|gbest - 2| < 0,01 dès l'itération 8)
+   graine 4 : gbest = 1.999953  f = 4.00000000  (|gbest - 2| < 0,01 dès l'itération 7)

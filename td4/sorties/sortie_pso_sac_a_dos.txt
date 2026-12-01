@@ -1,0 +1,9 @@
+Instance P01 (10 objets), capacité 165
+  Meilleur sac trouvé : objets [1, 2, 3, 4, 6]
+  Valeur = 309  (poids 165 / 165)   optimum exact = 309   écart = 0.00 %
+  meilleure valeur atteinte à l'itération 4
+
+Instance corrélée (50 objets), capacité 1252
+  Valeur = 1571  (poids 1251 / 1252)   optimum exact = 1592   écart = 1.32 %
+  meilleure valeur atteinte à l'itération 46
+

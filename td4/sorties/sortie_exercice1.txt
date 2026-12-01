@@ -1,0 +1,20 @@
+Population : ['10001', '11100', '00011', '01110'], adaptations [20, 10, 5, 15]
+f moyenne = 50 / 4 = 12.5   pc = 0.1, pm = 0.01, l = 5
+
+H1 = 1****
+  instances : [('10001', 20), ('11100', 10)]  ->  m(H,0) = 2
+  f(H) = 15.0   o(H) = 1   delta(H) = 0
+  après sélection : 2 x 15.0 / 12.5 = 2.4000
+  facteur de survie : 1 - 0.1x0/4 - 1x0.01 = 0.9900
+  m(H1, 1) >= 2.3760   (sans approximer (1-pm)^o : 2.3760)
+
+H2 = 0**10
+  instances : [('01110', 15)]  ->  m(H,0) = 1
+  f(H) = 15.0   o(H) = 3   delta(H) = 4
+  après sélection : 1 x 15.0 / 12.5 = 1.2000
+  facteur de survie : 1 - 0.1x4/4 - 3x0.01 = 0.8700
+  m(H2, 1) >= 1.0440   (sans approximer (1-pm)^o : 1.0479)
+
+Simulation Monte-Carlo (200 000 générations) :
+  H1 : nombre moyen d'instances en génération 1 = 2.3908
+  H2 : nombre moyen d'instances en génération 1 = 1.1093

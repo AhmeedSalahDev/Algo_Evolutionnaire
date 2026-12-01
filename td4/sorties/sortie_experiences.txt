@@ -1,0 +1,12 @@
+H1: borne 2.3760  simulation 2.3908
+H2: borne 1.0440  simulation 1.1093
+essaim inertie 0.8: écart-type des positions à t=40 = 0.4425
+essaim inertie 0.4: écart-type des positions à t=40 = 0.0062
+PSO: moyenne 1578.60  min 1570.0  max 1591.0  optimum atteint 0/20
+ACO: moyenne 1591.85  min 1590  max 1592  optimum atteint 18/20
+optimum 1592, glouton 1528
+ACO beta=0: moyenne 1582.85, optimum 0%
+ACO beta=1: moyenne 1588.85, optimum 35%
+ACO beta=2: moyenne 1591.85, optimum 90%
+ACO beta=3: moyenne 1592.00, optimum 100%
+ACO beta=5: moyenne 1592.00, optimum 100%
